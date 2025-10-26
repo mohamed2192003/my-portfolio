@@ -1,6 +1,7 @@
 "use client"
 
 import { ArrowRight } from "lucide-react"
+import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { useScrollAnimation } from "@/hooks/use-scroll-animation"
 
@@ -8,9 +9,22 @@ export function Hero() {
   const { ref, isVisible } = useScrollAnimation()
 
   return (
-    <section id="about" className="relative overflow-hidden py-20 sm:py-32" ref={ref}>
+    <section id="about" className="relative overflow-hidden py-32 sm:py-48" ref={ref}>
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="grid gap-12 lg:grid-cols-2 lg:gap-8 items-center">
+        <div className="grid gap-16 lg:grid-cols-2 lg:gap-12 items-center">
+          <div
+            className={`relative h-[600px] sm:h-[700px] min-h-[600px] rounded-xl overflow-hidden group cursor-pointer transition-all duration-300 ${isVisible ? "animate-slide-in-3d" : "opacity-0"} hover-3d-tilt border border-primary/20 hover:border-primary/50`}
+          >
+            <Image
+              src="/images/profile.jpg"
+              alt="Mohamed Shawky - Professional Headshot"
+              fill
+              className="object-cover transition-all duration-300 group-hover:scale-105"
+              priority
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-primary/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+          </div>
+
           <div
             className={`space-y-6 transition-all duration-700 ${isVisible ? "animate-slide-in-3d-left" : "opacity-0"}`}
           >
@@ -74,19 +88,6 @@ export function Hero() {
               >
                 Email
               </a>
-            </div>
-          </div>
-
-          <div
-            className={`relative h-96 sm:h-full min-h-96 rounded-lg bg-gradient-to-br from-primary/20 to-accent/20 border border-border flex items-center justify-center group cursor-pointer transition-all duration-300 ${isVisible ? "animate-slide-in-3d" : "opacity-0"} hover-3d-tilt`}
-          >
-            <div className="text-center animate-float3d">
-              <div className="text-6xl font-bold text-primary/30 transition-all duration-300 group-hover:text-primary/50 group-hover:scale-110">
-                MS
-              </div>
-              <p className="text-foreground/40 mt-4 transition-all duration-300 group-hover:text-foreground/60">
-                Data • Development • Design
-              </p>
             </div>
           </div>
         </div>
