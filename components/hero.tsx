@@ -81,7 +81,7 @@ export function Hero() {
                 LinkedIn
               </a>
               <a
-                href="https://github.com/mohamed2192003"
+                href="https://github.com/mohamed2192003?tab=repositories"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="GitHub Profile"
