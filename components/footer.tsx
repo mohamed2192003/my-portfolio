@@ -16,7 +16,7 @@ export function Footer() {
               LinkedIn
             </a>
             <a
-              href="https://github.com"
+              href="https://github.com/mohamed2192003"
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-foreground/60 hover:text-primary transition-all duration-300 hover:scale-110 hover:-translate-y-1 inline-block"

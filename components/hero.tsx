@@ -12,7 +12,6 @@ export function Hero() {
     <section id="about" ref={ref} className="relative overflow-hidden py-20 sm:py-28 lg:py-36">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-16 lg:grid-cols-2 lg:gap-12">
-          {/* ===== Image Section ===== */}
           <div
             className={`relative w-full aspect-[3/4] sm:aspect-[2/3] md:aspect-[3/4] lg:aspect-[4/5] rounded-2xl overflow-hidden group cursor-pointer border border-primary/20 transition-all duration-700 ${
               isVisible ? "animate-fade-in-up" : "opacity-0 translate-y-10"
@@ -27,11 +26,9 @@ export function Hero() {
               className="object-cover transition-transform duration-500 group-hover:scale-105"
             />
 
-            {/* Gradient overlay */}
             <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
           </div>
 
-          {/* ===== Text Section ===== */}
           <div
             className={`space-y-6 transition-all duration-700 delay-200 ${
               isVisible ? "animate-fade-in-left" : "opacity-0 -translate-x-10"
